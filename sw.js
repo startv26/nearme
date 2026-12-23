@@ -5,7 +5,7 @@ const SHELL_FILES = ['./', './index.html', './manifest.webmanifest', './favicon.
 self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
-      const cache = await caches.open('nearme-shell-v1');
+      const cache = await caches.open('nearme-shell-v2');
       await cache.addAll(SHELL_FILES).catch(() => {});
       await self.skipWaiting();
     })(),
@@ -16,7 +16,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
       const keys = await caches.keys();
-      await Promise.all(keys.filter((k) => k !== 'nearme-shell-v1').map((k) => caches.delete(k)));
+      await Promise.all(keys.filter((k) => k !== 'nearme-shell-v2').map((k) => caches.delete(k)));
       await self.clients.claim();
     })(),
   );
@@ -34,7 +34,7 @@ self.addEventListener('fetch', (event) => {
         try {
           return await fetch(req);
         } catch {
-          const cache = await caches.open('nearme-shell-v1');
+          const cache = await caches.open('nearme-shell-v2');
           return (await cache.match(SHELL)) || (await cache.match('./index.html')) || Response.error();
         }
       })(),
