@@ -854,6 +854,27 @@ svg.leaflet-image-layer.leaflet-interactive path {
 .nmreqbtn--wide{width:100%;justify-content:center;padding:.7rem 1rem;margin:0 0 .9rem;border-radius:14px;background:var(--brand-soft,#f4f6f8)}
 .nmreqbtn__badge{min-width:1.3rem;height:1.3rem;padding:0 .3rem;border-radius:999px;background:#c0392b;color:#fff;font-size:.72rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
 .empty-card{padding:1.1rem;display:flex;flex-direction:column;gap:.8rem;align-items:flex-start}
+.nmfaq{display:flex;flex-direction:column;gap:.5rem;margin:.4rem 0 1rem}
+.nmfaq__item{background:var(--card,#fff);border:1px solid var(--line,#e8e8e8);border-radius:14px;padding:.75rem .9rem}
+.nmfaq__item summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.nmfaq__item summary::-webkit-details-marker{display:none}
+.nmfaq__item summary::after{content:"+";font-weight:700;color:#8a8a8a}
+.nmfaq__item[open] summary::after{content:"\2212"}
+.nmfaq__item p{margin:.6rem 0 0;color:#5b6470;font-size:.9rem;line-height:1.7}
+.nmproblem{display:flex;flex-direction:column;gap:.7rem;align-items:stretch}
+.nmproblem h2{margin:0;font-size:1rem}
+.nmproblem__text{width:100%;box-sizing:border-box;border:1px solid #e2e2e2;border-radius:12px;padding:.7rem .8rem;font:inherit;background:#f7f8fa;resize:vertical}
+.nmproblem .btn{width:100%}
+.nmproblem__done{padding:1rem;display:flex;flex-direction:column;gap:.7rem;align-items:flex-start}
+.nmcontact{padding:1rem;margin:.2rem 0 .8rem}
+.nmcontact h2{margin:0 0 .4rem;font-size:1rem}
+.nmswitchrow{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin:.2rem 0 .4rem}
+.nmswitch{width:46px;height:26px;border-radius:999px;border:1px solid #ddd;background:#e9ebef;position:relative;cursor:pointer;padding:0;flex:0 0 auto}
+.nmswitch.is-on{background:#1f7a4d;border-color:#1f7a4d}
+.nmswitch__dot{position:absolute;top:2px;inset-inline-start:2px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .15s}
+.nmswitch.is-on .nmswitch__dot{transform:translateX(20px)}
+html[dir=rtl] .nmswitch.is-on .nmswitch__dot{transform:translateX(-20px)}
+.nmempty{padding:1.1rem}
 </style>
   </head>
   <body>
