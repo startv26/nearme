@@ -839,6 +839,11 @@ svg.leaflet-image-layer.leaflet-interactive path {
 .nmadmin__quote{margin:0;font-size:13px;color:#41506b;background:#f7f9fd;border-radius:12px;padding:8px 10px}
 .nmadmin__actions{display:flex;flex-wrap:wrap;gap:8px}
 .btn--ghost{background:#f2f4f8;color:#41506b}
+
+/* the old picker pin rule (.nmpin span) also matched the price pill: raise specificity */
+.nmpin .nmpin__pill{display:inline-flex;align-items:center;justify-content:center;position:relative;transform:translate(-50%,-100%);width:auto;height:auto;min-width:46px;margin:0;padding:4px 9px;border-radius:999px;background:var(--c,#2f6bff);color:#fff;font-size:11.5px;font-weight:700;line-height:1.35;border:2px solid #fff;box-shadow:0 4px 12px #0d1b3a33;white-space:nowrap;font-variant-numeric:tabular-nums}
+.nmpin .nmpin__pill::after{content:"";position:absolute;bottom:-4px;left:50%;width:8px;height:8px;margin:0;border-radius:0 0 2px 0;transform:translateX(-50%) rotate(45deg);background:inherit;border-right:2px solid #fff;border-bottom:2px solid #fff}
+.nmpin.is-active .nmpin__pill{transform:translate(-50%,-100%) scale(1.14);box-shadow:0 8px 20px #0d1b3a55;border-width:3px;z-index:5}
 </style>
   </head>
   <body>
